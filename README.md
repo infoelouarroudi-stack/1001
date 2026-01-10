@@ -595,3 +595,290 @@ OD = 7,5
 ---
 
 *Fin du document*
+
+
+
+
+
+
+-----------------------
+# Exercices de Statistiques - 3ᵉ Collège
+## Tableaux d'intervalles - Format contrôle de classe
+
+---
+
+## 🟢 EXERCICE 1 – NIVEAU FACILE
+
+**Statistiques avec intervalles – contrôle normal**
+
+On a relevé les **notes de mathématiques** d'une classe de 3ᵉ. Les résultats sont regroupés dans le tableau suivant :
+
+| Intervalles de notes | [0 ; 5[ | [5 ; 10[ | [10 ; 15[ | [15 ; 20] |
+|---------------------|---------|----------|-----------|-----------|
+| Effectifs           | 2       | 6        | 8         | 4         |
+
+### Questions
+
+1. Quel est l'**effectif total** de la classe ?
+2. Quelle est la **classe modale** ?
+3. Déterminer la **moyenne approchée** de cette série.
+4. Déterminer la **médiane** de la série.
+5. Calculer l'**étendue** des notes.
+6. Interpréter la moyenne obtenue.
+7. Peut-on dire que la majorité des élèves a la moyenne (≥ 10) ? Justifier.
+
+---
+
+## ✅ CORRECTION – EXERCICE 1
+
+### 1️⃣ Effectif total
+
+```
+2 + 6 + 8 + 4 = 20
+```
+
+**Réponse :** L'effectif total est de **20 élèves**.
+
+---
+
+### 2️⃣ Classe modale
+
+La classe ayant l'effectif le plus élevé est **[10 ; 15[** avec 8 élèves.
+
+**Réponse :** La classe modale est **[10 ; 15[**.
+
+---
+
+### 3️⃣ Moyenne approchée
+
+On prend le **centre de chaque intervalle** :
+
+| Intervalle | Centre | Effectif | Centre × Effectif |
+|-----------|--------|----------|-------------------|
+| [0 ; 5[   | 2,5    | 2        | 5                 |
+| [5 ; 10[  | 7,5    | 6        | 45                |
+| [10 ; 15[ | 12,5   | 8        | 100               |
+| [15 ; 20] | 17,5   | 4        | 70                |
+| **Total** |        | **20**   | **220**           |
+
+```
+Moyenne = 220 ÷ 20 = 11
+```
+
+**Réponse :** La moyenne approchée est de **11/20**.
+
+---
+
+### 4️⃣ Médiane
+
+Effectif total = 20  
+La médiane est entre la **10ᵉ et la 11ᵉ valeur**.
+
+**Effectifs cumulés croissants :**
+- [0 ; 5[ → 2
+- [5 ; 10[ → 2 + 6 = 8
+- [10 ; 15[ → 8 + 8 = 16
+- [15 ; 20] → 16 + 4 = 20
+
+La 10ᵉ et la 11ᵉ valeur se trouvent dans l'intervalle [10 ; 15[.
+
+**Réponse :** La médiane appartient à la classe **[10 ; 15[**.
+
+---
+
+### 5️⃣ Étendue
+
+```
+Étendue = valeur maximale - valeur minimale
+Étendue = 20 - 0 = 20
+```
+
+**Réponse :** L'étendue est de **20**.
+
+---
+
+### 6️⃣ Interprétation
+
+La moyenne est de **11/20**, ce qui correspond à une note légèrement supérieure à la moyenne. Le niveau global de la classe est **correct**.
+
+---
+
+### 7️⃣ Majorité ≥ 10 ?
+
+Nombre d'élèves ayant au moins 10 : 8 + 4 = **12 élèves**
+
+```
+12 ÷ 20 = 0,6 = 60%
+```
+
+Puisque 60% > 50%, la majorité a la moyenne.
+
+**Réponse :** **Oui**, la majorité des élèves a la moyenne ou plus.
+
+---
+
+---
+
+## 🔴 EXERCICE 2 – NIVEAU DIFFICILE
+
+**Statistiques avec intervalles – niveau élevé**
+
+La durée (en minutes) d'utilisation quotidienne du téléphone portable par des élèves est donnée par le tableau suivant :
+
+| Durée (en min) | [0 ; 30[ | [30 ; 60[ | [60 ; 120[ | [120 ; 180] |
+|---------------|----------|-----------|------------|-------------|
+| Effectifs     | 5        | 9         | 10         | 6           |
+
+### Questions
+
+1. Calculer l'**effectif total**.
+2. Déterminer la **classe modale**.
+3. Calculer la **moyenne approchée** du temps d'utilisation.
+4. Déterminer la **médiane**.
+5. Calculer l'**étendue**.
+6. Donner un **intervalle contenant la moyenne**.
+7. Calculer la **fréquence** de la classe [60 ; 120[.
+8. Dire si plus de 50% des élèves utilisent leur téléphone plus d'1 heure par jour.
+9. Interpréter les résultats.
+
+---
+
+## ✅ CORRECTION – EXERCICE 2
+
+### 1️⃣ Effectif total
+
+```
+5 + 9 + 10 + 6 = 30
+```
+
+**Réponse :** L'effectif total est de **30 élèves**.
+
+---
+
+### 2️⃣ Classe modale
+
+La classe ayant l'effectif le plus élevé est **[60 ; 120[** avec 10 élèves.
+
+**Réponse :** La classe modale est **[60 ; 120[**.
+
+---
+
+### 3️⃣ Moyenne approchée
+
+On calcule le centre de chaque intervalle :
+
+| Intervalle  | Centre | Effectif | Centre × Effectif |
+|------------|--------|----------|-------------------|
+| [0 ; 30[   | 15     | 5        | 75                |
+| [30 ; 60[  | 45     | 9        | 405               |
+| [60 ; 120[ | 90     | 10       | 900               |
+| [120 ;180] | 150    | 6        | 900               |
+| **Total**  |        | **30**   | **2280**          |
+
+```
+Moyenne = 2280 ÷ 30 = 76 min
+```
+
+**Réponse :** La moyenne approchée est de **76 minutes**.
+
+---
+
+### 4️⃣ Médiane
+
+Effectif total = 30  
+Position médiane : entre la **15ᵉ et 16ᵉ valeur**
+
+**Effectifs cumulés croissants :**
+- [0 ; 30[ → 5
+- [30 ; 60[ → 5 + 9 = 14
+- [60 ; 120[ → 14 + 10 = 24
+- [120 ; 180] → 24 + 6 = 30
+
+La 15ᵉ et la 16ᵉ valeur se trouvent dans l'intervalle [60 ; 120[.
+
+**Réponse :** La médiane appartient à la classe **[60 ; 120[**.
+
+---
+
+### 5️⃣ Étendue
+
+```
+Étendue = 180 - 0 = 180 minutes
+```
+
+**Réponse :** L'étendue est de **180 minutes**.
+
+---
+
+### 6️⃣ Intervalle de la moyenne
+
+La moyenne calculée est de 76 minutes.
+
+**Réponse :** La moyenne appartient à l'intervalle **[60 ; 120[**.
+
+---
+
+### 7️⃣ Fréquence de [60 ; 120[
+
+```
+Fréquence = 10 ÷ 30 = 1/3 ≈ 0,33 = 33,3%
+```
+
+**Réponse :** La fréquence de la classe [60 ; 120[ est de **1/3** soit environ **33,3%**.
+
+---
+
+### 8️⃣ Plus de 1 heure ?
+
+1 heure = 60 minutes
+
+Nombre d'élèves utilisant leur téléphone plus de 60 min : 10 + 6 = **16 élèves**
+
+```
+16 ÷ 30 ≈ 0,53 = 53,3%
+```
+
+Puisque 53,3% > 50%, la majorité utilise le téléphone plus d'1 heure.
+
+**Réponse :** **Oui**, plus de 50% des élèves utilisent leur téléphone plus d'1 heure par jour.
+
+---
+
+### 9️⃣ Interprétation
+
+L'usage du téléphone est **élevé** chez la majorité des élèves, avec une moyenne de 76 minutes par jour. Plus de la moitié des élèves dépassent 1 heure d'utilisation quotidienne, ce qui peut soulever des questions sur le temps d'écran et son impact sur les études.
+
+---
+
+---
+
+## 📝 Résumé des compétences évaluées
+
+**Exercice 1 (Facile) :**
+- Calcul d'effectif total
+- Identification de la classe modale
+- Calcul de moyenne avec centres de classes
+- Détermination de la médiane par effectifs cumulés
+- Calcul d'étendue
+- Interprétation de résultats
+- Calcul de pourcentages
+
+**Exercice 2 (Difficile) :**
+- Toutes les compétences de l'exercice 1
+- Calcul de fréquences
+- Identification d'intervalle contenant une valeur
+- Analyse comparative avec un seuil
+- Interprétation approfondie
+
+---
+
+## 💡 Conseils méthodologiques
+
+1. **Pour la moyenne approchée** : Toujours utiliser le centre de l'intervalle (borne inférieure + borne supérieure) ÷ 2
+2. **Pour la médiane** : Calculer les effectifs cumulés croissants et repérer l'intervalle contenant la valeur centrale
+3. **Pour la classe modale** : C'est l'intervalle ayant l'effectif le plus grand
+4. **Pour l'étendue** : Différence entre la borne supérieure du dernier intervalle et la borne inférieure du premier
+
+---
+
+**Ces exercices sont conformes au programme officiel de 3ᵉ et peuvent servir de support pour un contrôle de classe.**
